@@ -35,4 +35,4 @@ Avahi 0.8.0 or later is needed for localhost support.
 Security
 --------
 
-Snaps run with some level of [confinement}(https://snapcraft.io/docs/snap-confinement) on the system.  Snap servers run as the root user within the confined environment, but can drop privileges if desired, e.g., to the "lp" user.
+Snaps run with some level of [confinement](https://snapcraft.io/docs/snap-confinement) on the system.  Snap servers run as the root user within the confined environment, but can drop privileges if desired, e.g., to the "lp" user.
