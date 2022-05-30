@@ -6,5 +6,5 @@ OS-specific content:
 
 Environment-specific content:
 
-- Snapcraft
+- [Packaging with Snapcraft](Packaging with Snapcraft)
 
