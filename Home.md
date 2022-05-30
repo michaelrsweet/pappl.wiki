@@ -11,4 +11,4 @@ Environment-specific content:
 Design documentation:
 
 - Printer support/drivers
-- Scanner support/drivers
+- [Scanner support/drivers](https://github.com/michaelrsweet/pappl/wiki/Scanner-Drivers-Support)
