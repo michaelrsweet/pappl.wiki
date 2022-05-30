@@ -2,9 +2,13 @@ This wiki is intended as the source of extended knowledge that doesn't necessari
 
 OS-specific content:
 
-- TBD
+- [macOS Considerations](https://github.com/michaelrsweet/pappl/wiki/macOS-Considerations)
 
 Environment-specific content:
 
-- [Packaging with Snapcraft](Packaging with Snapcraft)
+- [Packaging with Snapcraft](https://github.com/michaelrsweet/pappl/wiki/Packaging-with-Snapcraft)
 
+Design documentation:
+
+- Printer support/drivers
+- Scanner support/drivers
