@@ -1,4 +1,4 @@
-[PAPPL](https://www.msweet.org/pappl) is Copyright © 2019-2022 by Michael R Sweet.
+[PAPPL](https://www.msweet.org/pappl) is Copyright © 2019-2025 by Michael R Sweet.
 
 This software is licensed under the Apache License Version 2.0 with an exception
 to allow linking against GPL2/LGPL2 software (like older versions of CUPS).  See
